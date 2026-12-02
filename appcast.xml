@@ -3,13 +3,25 @@
     <channel>
         <title>IKET: Kepegawaian Mandiri</title>
         <item>
-            <title>Version 1.5.1</title>
-            <description>Enhance features, fix issues</description>
-            <pubDate>Wed, 02 Sep 2026 18:49:00 +0700</pubDate>
+            <title>Version 2.0.0</title>
+            <description>Bug Fixes and Performance Improvements</description>
+            <pubDate>Sat, 28 Nov 2026 08:00:00 +0700</pubDate>
             <enclosure
                 url="https://play.google.com/store/apps/details?id=com.insancitamultimedia.iket"
-                sparkle:version="1.5.1"
+                sparkle:version="2.0.0"
                 sparkle:os="android" />
+            <sparkle:tags>
+            <sparkle:criticalUpdate />
+            </sparkle:tags>
+        </item>
+        <item>
+            <title>Version 2.0.0</title>
+            <description>Bug Fixes and Performance Improvements</description>
+            <pubDate>Sun, 29 Nov 2026 08:00:00 +0700</pubDate>
+            <enclosure
+                url="https://apps.apple.com/id/app/iket-kepegawaian-mandiri/id6776149233"
+                sparkle:version="2.0.0"
+                sparkle:os="ios" />
             <sparkle:tags>
             <sparkle:criticalUpdate />
             </sparkle:tags>
